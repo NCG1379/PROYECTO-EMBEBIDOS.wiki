@@ -4,11 +4,11 @@ Welcome to the PROYECTO-EMBEBIDOS wiki!
 
 ## Descripción del Funcionamiento:
 
+![Smart_glasses_for_blind](https://user-images.githubusercontent.com/17690499/29135184-e7d7cd18-7cfe-11e7-89e6-9b8a049f6ace.jpg)
+
 El propósito de las SenGlasses es poder ser un miembro más para una persona con limitaciones sensoriales - se debe observar como una herramienta para el ser humano - permitiendole mediante la adaptación y capacitación la posibilidad de: 
 -Determinar los objetos distribuidos a su alrededor.
 -Facilitar la comunicación con sus familiares y amigos.
-
-![Smart_glasses_for_blind](https://user-images.githubusercontent.com/17690499/29135184-e7d7cd18-7cfe-11e7-89e6-9b8a049f6ace.jpg)
 
 ![brazalete_sensor](https://user-images.githubusercontent.com/17690499/29135190-eea6b244-7cfe-11e7-9eb9-a3a86090bc45.jpg)
 
