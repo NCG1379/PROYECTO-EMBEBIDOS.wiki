@@ -10,7 +10,7 @@ El propósito de las SenGlasses es poder ser un miembro más para una persona co
 
 ![Smart_glasses_for_blind](https://user-images.githubusercontent.com/17690499/29135184-e7d7cd18-7cfe-11e7-89e6-9b8a049f6ace.jpg)
 
-https://user-images.githubusercontent.com/17690499/29135181-e6eea25a-7cfe-11e7-9843-6ad0fe102d12.jpg
+https://user-images.githubusercontent.com/17690499/29135190-eea6b244-7cfe-11e7-9eb9-a3a86090bc45.jpg
 
 El dispositivo constara de unas gafas inteligentes y un brazalete los cuales estaran diseñados para detectar los objetos proximos a la persona a distancias que estaran en un rando de 3cm a 2metros, traduciendo su cercanía en vibraciones las cuales aumentaran su frecuencia conforme la persona se acerca al objeto en cuestión.
 
