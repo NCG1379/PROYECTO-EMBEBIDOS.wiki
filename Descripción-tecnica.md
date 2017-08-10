@@ -7,3 +7,7 @@ El dispositivo censara la distancia que están los objetos de la persona a tráv
 De igual modo el seenglasses permite recibir y rechazar llamadas. Esta funcionalidad la hace gracias conexión que se realiza con el celular mediante una aplicación móvil que usa el bluethooth como canal de comunicación, por lo que el sistema al detectar una llamada notificara mediante notas de voz, la persona que lo esta llamando o el numero del cual recibe la llamada, de esta manera se podrá elegir si se desea contestar o rechazar la llamada. Para realizar llamadas, se puede presionar los botones ubicados en el brazalete que activen esta función y mediante el desplazamiento de un cronógrafo ubicado en la parte superior del brazalete, se podrá seleccionar la persona que se desea llamar, para saber que persona o numero se ha seleccionado el senglasses podrá leer el contacto y mediante los audífonos notificarle que contacto ha seleccionado.
 
 ![smart_watch](https://user-images.githubusercontent.com/17690499/29152981-466c7fee-7d50-11e7-80e2-0a3b486b07ee.jpg)
+
+## Diagrama de Flujo - Detección de Objetos
+
+![smart_watch](https://user-images.githubusercontent.com/17690499/29152981-466c7fee-7d50-11e7-80e2-0a3b486b07ee.jpg)
