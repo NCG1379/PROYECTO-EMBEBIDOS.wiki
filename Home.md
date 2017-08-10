@@ -1,5 +1,10 @@
 # PROYECTO EMBEBIDOS: SenGlasses
 
+# Integrantes del grupo
+
+**Nicolas Cubillos Giraldo**  ncubillosg@unal.edu.co 
+**Julián C. Navarrete Rubio** jcnavarreter@unal.edu.co
+
 ## Descripción del Funcionamiento:
 
 ![Smart_glasses_for_blind](https://user-images.githubusercontent.com/17690499/29135184-e7d7cd18-7cfe-11e7-89e6-9b8a049f6ace.jpg)
