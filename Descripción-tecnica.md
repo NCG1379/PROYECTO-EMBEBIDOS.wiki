@@ -10,4 +10,4 @@ De igual modo el seenglasses permite recibir y rechazar llamadas. Esta funcional
 
 ## Diagrama de Flujo - Detección de Objetos
 
-![smart_watch](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/DiagramaFlujo.png)
+![smart_watch](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/IMAGENS/DiagramaFlujo001.png)
