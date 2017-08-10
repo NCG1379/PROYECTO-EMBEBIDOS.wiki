@@ -2,8 +2,10 @@
 
 # Integrantes del grupo
 
-**Nicolas Cubillos Giraldo**  ncubillosg@unal.edu.co 
-**Julián C. Navarrete Rubio** jcnavarreter@unal.edu.co
+* **Nicolas Cubillos Giraldo**  ncubillosg@unal.edu.co 
+
+
+* **Julián C. Navarrete Rubio** jcnavarreter@unal.edu.co
 
 ## Descripción del Funcionamiento:
 
