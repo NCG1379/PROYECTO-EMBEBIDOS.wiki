@@ -1,5 +1,3 @@
-Welcome to the PROYECTO-EMBEBIDOS wiki!
-
 # PROYECTO EMBEBIDOS: SenGlasses
 
 ## Descripción del Funcionamiento:
