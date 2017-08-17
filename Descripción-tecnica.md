@@ -26,7 +26,7 @@ El dispositivo SenGlasses debe tener la característica de comunicación con el 
 * L: Left
 * N: Null
 
-Algunos códigos como el Braile o el Constanz (código patentado por una colombiana para leer los colores), permiten a las personas con la capacidad visual disminuida leer y entender el mundo a través de estas herramientas, nuestra propuesta es utilizar estímulos eléctricos como los que utiliza nuestro sistema nervioso para comunicarse entre neuronas. 
+Algunos códigos como el Braile o el Constanz (código patentado por una colombiana para leer los colores), permiten a las personas con la capacidad visual disminuida leer y entender el mundo a través de estas herramientas, nuestra propuesta es utilizar estímulos eléctricos como los que utiliza nuestro sistema nervioso para comunicarse entre neuronas y de esta manera darle al usuario una herramienta para interpretar las lecturas de la SenGlasses. 
 
 ## Consumo de Energía del dispositivo
 
