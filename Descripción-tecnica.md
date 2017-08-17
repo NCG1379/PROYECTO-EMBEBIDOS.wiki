@@ -14,4 +14,23 @@ De igual modo el seenglasses permite recibir y rechazar llamadas. Esta funcional
 
 ## Estructura del Código - Sistema de Comunicación basado en las manos
 
+El dispositivo SenGlasses debe tener la característica de comunicación con el usuario, por lo tanto, se va a diseñar un sistema que sea capaz de transmitir la información mediante un código háptico que cumpla con las necesidades básicas del usuario. La solución al problema se observa desde el objetivo de estimular al usuario con leves descargar localizadas y continuas que le permitan identificar lo que está sucediendo en el entorno, tal cual como un ojo envía información continuamente, se debe crear un dispositivo que informe al usuario continuamente acerca de los objetos y sucesos que lo rodean.
+
+![Code_Hand](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/Mano.png)
+
+### Los códigos que se pueden observar tienen el siguiente significa:
+
+* F: Front
+* T: Top
+* R: Right
+* L: Left
+* N: Null
+
+Algunos códigos como el Braile o el Constanz (código patentado por una colombiana para leer los colores), permiten a las personas con la capacidad visual disminuida leer y entender el mundo a través de estas herramientas, nuestra propuesta es utilizar estímulos eléctricos como los que utiliza nuestro sistema nervioso para comunicarse entre neuronas. 
+
+## Consumo de Energía del dispositivo
+
+
+
+
 
