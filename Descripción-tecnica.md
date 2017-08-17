@@ -30,7 +30,7 @@ Algunos códigos como el Braile o el Constanz (código patentado por una colombi
 
 ## Consumo de Energía del dispositivo
 
-
+El dispositivo SenGlasses es un proyecto que reúne las características de unas gafas con sensores y una pulsera basa en el diseño de la pulsera Sunu, que tiene larga duración con más de 10 horas de batería.
 
 
 
