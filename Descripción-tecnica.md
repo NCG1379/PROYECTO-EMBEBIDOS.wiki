@@ -7,7 +7,7 @@ Las SenGlasses es un dispositivo que permite censar la distancia que hay del usu
 
 ## Diagrama de Flujo - Detección de Objetos
 
-![smart_watch](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/Diagrama.jpg)
+![Fluxe](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/Diagrama.jpg)
 
 ## Estructura del Código - Sistema de Comunicación basado en las manos
 
