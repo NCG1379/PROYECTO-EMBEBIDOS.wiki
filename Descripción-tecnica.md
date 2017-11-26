@@ -2,7 +2,7 @@
 
 Las SenGlasses es un dispositivo que permite censar la distancia que hay del usuario a objetos cercanos de él a través de sensores de ultrasonido los cuales enviaran un tren de 8 pulsos que colisionara con el ente desconocido y retornaran como un pulso el cual tendrá una longitud que sera proporcional a la distancia a la que están los objetos de la persona. Para notificar a la persona acerca de la proximidad de los objetos el controlador verificara si el objeto esta a una distancia inferior a 2 metros, si esta condición se cumple, este emitirá una vibración que tendrá una frecuencia proporcional a la proximidad del obstáculo con los sensores. 
 
-![funcionamiento_sonar](https://user-images.githubusercontent.com/17690499/29152897-a97a4a18-7d4f-11e7-877c-dc841806562a.png)
+![funcionamiento_sonar](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/SRF02.png)
 
 
 ## Diagrama de Flujo - Detección de Objetos
