@@ -4,8 +4,9 @@
 
 * **Nicolas Cubillos Giraldo**  ncubillosg@unal.edu.co 
 
-
 * **Julián C. Navarrete Rubio** jcnavarreter@unal.edu.co
+
+* **Giovany Crasby Britton Orozco** gcbrittono@unal.edu.co
 
 ## Descripción del Funcionamiento:
 
