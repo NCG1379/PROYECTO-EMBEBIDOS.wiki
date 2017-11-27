@@ -36,4 +36,4 @@ La implementación de software usando el sistema Chibios/HAL para el RT-STM32F10
 
 ![I2C](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/funcionamiento_arduino.png)
 
-![I2C](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/funcionamiento_arduino.png)
+![I2C](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/resultado_stm32.png)
