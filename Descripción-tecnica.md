@@ -15,6 +15,13 @@ El método que utiliza las SenGlasses para poder avisar al usuario de la proximi
 
 ![Vibrat](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/Vibrator.jpg)
 
+Los sensores debido a que tienen un rango de 6 metros para realizar la medición detectan cambios a una distancia considerable, por lo tanto, en las SunGlasses se implementa una escala logarítmica para que de ese modo los mini vibradores puedan variar la intensidad de la vibración que solo sea muy fuerte cuando el objeto esté cerca.
+
+## Pantalla LCD 16x2
+
+El uso de una pantalla LCD manejada por el protocolo I2C se utiliza para poder ver la información de distancia de los sensores. Además, la pantalla podrá ser usada para la configuración de los sensores para verificar su correcto funcionamiento. 
+
+![LCD](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/LCDI2C.png)
 
 
 ## Consumo de Energía del dispositivo
