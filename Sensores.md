@@ -2,7 +2,7 @@
 
 ## Sensor de ultrasonido 
 
-![Sesnsor_ultrasonido](https://user-images.githubusercontent.com/17690499/29133744-1353898c-7cfa-11e7-8859-6e385941be30.jpg)
+![funcionamiento_sonar](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/SRF02.png)
 
 
 Sesnor capaz de medir la distancia entre 3cm y 4metros, este dispositivo se comunica a través del protocolo i2c y su precio es de $71.450.oo.
