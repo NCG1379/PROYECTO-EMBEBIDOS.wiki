@@ -9,6 +9,8 @@ Las SenGlasses es un dispositivo que permite censar la distancia que hay del usu
 
 ## Gisroscopio
 
+A partir del giroscopio se plantea que el sensor detecte la inclinación del sensor respecto al suelo, esto para dar la opción al usuario de poder configurar la lectura del mismo, es decir si desea leer la distancia que recibe el sensor sin tener en cuenta la inclinación de este, o el usario puede activar una opción que permite leer la distancia que representa el objeto que esta frente a el.
+
 ![Giroscopio](https://user-images.githubusercontent.com/17690499/29133781-2b8a5a1c-7cfa-11e7-84aa-f8101a9fb493.jpg)
 
 
@@ -29,8 +31,7 @@ El uso de una pantalla LCD manejada por el protocolo I2C se utiliza para poder v
 
 ## Consumo de Energía del dispositivo
 
-El dispositivo SenGlasses es un proyecto que reúne las características de unas gafas con sensores y una pulsera basa en el diseño de la pulsera Sunu, que tiene larga duración con más de 10 horas de batería.# 
-# 
+El dispositivo SenGlasses es un proyecto que reúne las características de unas gafas con sensores y una pulsera basa en el diseño de la pulsera Sunu, que tiene larga duración con más de 10 horas de batería.
 
 ## Diagrama de Flujo - Detección de Objetos
 
