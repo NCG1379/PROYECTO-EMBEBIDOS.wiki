@@ -29,3 +29,9 @@ La implementación de software usando el sistema Chibios/HAL para el RT-STM32F10
 ## Controlador de la maquina de estados
 
 ![UART](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/PWM.PNG) 
+
+# Problemas de Software
+
+## Problemas con el I2C
+
+
