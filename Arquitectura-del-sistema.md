@@ -5,3 +5,15 @@ La idea central tras la definición de este proyecto consiste en diseñar una un
 
 La palca que utilizamos en el proyecto se basa en la arquitectura ARM Cortex, arónimo que significa Acorn RISC Machine, architecture of a Reduced Instruction Set Computer (RISC). Una arquitectura basada para la implemenatción de sistemas computacionales o embebidos. Estos procesadores se clasifican en 3 estructuras distintas dependiedo del proposito al que requieren ser utilizadas, estas son:
 
+* ARM Cotex-M.
+* ARM Cortex-A.
+* ARM Cortex-R.
+
+Cada una de estas arquitecturas presenta sus propias ventajas dependiendo del proposito por el cual se diseña el sistema embebido.
+
+### Cortex-M: Son arquitecturas diseñadas para ser utilizadas en aplicaciones que requieren poco espacio y bajo consumo de potencia. Se diseñan especialmente para ser diseñados como procesadores deterministicos y de procesamiento de tiempo real. M hace referencia a micontrolador.
+
+### Cortex-A: Es una arquitectura diseñada para alto rendimiento. Este tipo de procesadores estan diseñados para ejecutar apliaciones, de aquí la denominaciónA.
+
+### Cortex-R: Estos procesadores se diseñan con especial énfasis en la reslución de problemas de tiempo real. Este tipo de procesadores ofrece gran rendimiento donde se hace necesario que se de cofiabilidad, tolerancia a fallos y respuestas determinísticas a probemas reales. 
+
