@@ -2,7 +2,7 @@
 
 Las gafas y pulsera que utilizan el sonar y vibraciones para brindar la mayor movilidad a las personas con discapacidad visual.
 
-## Modo de uso
+## Modo de funcionamiento
 
 ### Gafas
 
@@ -25,3 +25,6 @@ El usuario debe colocarse la pulsera, tal que, el el sensor quede apuntando haci
 
 En estos rangos las sensibilidades altas van a presentar una vibración mayor indicando la proximidad con objetos o abismos.
 
+### Zona Muerta
+
+Cuando el sistema no detecta nada en el sensor de las gafas y la pulsera envía unos pulsos para indicar al usuario que el sistema sigue funcionando. 
