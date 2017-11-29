@@ -32,3 +32,30 @@ STM32F1 	ARM Cortex-M3 	2.0 to 3.6 	24 to 72 	16k to 1M 	4 to 96 	USB 2.0 FS/OTG
 Para la parte de control de sistema operativo se integró al dispositivo el Onion Omega 2+, encargado de las operaciones y ejecuciones de taeas destinadas a los dispositivios hardware.
 
 ![](https://www.board-db.org/news/wp-content/uploads/2016/09/omega2-1024x536.jpg) 
+
+La omega es un hardware orientado al desarrollo de plataformas, esta trae incorporada con sigo WIFI y un sistema operativo completo funcional de Linux. Su principal objetivo se orienta a desarrollo de plataformas de internet de las cosas. Sus especificaciones son las siguientes:
+
+### Especificaciones base de operación
+
+Procesador Qualcomm Atheros AR9331 SoC.
+
+Componentes On-board:
+    400 MHz MIPS 24Kc Big-Endian Processor
+    64MB of DDR2 RAM running at 400 MHz
+    16MB of on-board flash storage
+    Support for USB 2.0
+    Support for Ethernet at 100 Mbps
+    802.11b/g/ WiFi at 150 Mbps
+
+### Conectividad
+
+The Omega also has the following:
+
+    18 GPIOs digitales 
+    Protocolo UART
+    Suporte SPI
+    Suporte  I2S
+
+
+
+
