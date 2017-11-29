@@ -58,6 +58,9 @@ The Omega also has the following:
 
 La idea detrás de la utilización de la omega radica en la capacidad de procesamiento y la utilización de un sistema operativo para poder procesar los datos, con este esquema las tareas hardware se ejecutan por la STM32F1 por el esquema de microprocesador, mientras que as operaciones aritméticas se controlan por medio del sistema operativo. Esto pudo levarse acabo gracias a la facilidad que presenta la omega para hacer cross compilación y tener a capacidad de ejecutar librerías de C- C++. Con esto se comunican la omega junto con la STM utilizando un protocolo serial en donde la omega tenga acceso a las variables que recibe la STM y así poder lograr el procesamiento de los datos de una forma más eficiente y compacta.
 
+# Esquema de funcionamiento general del dispositivo
+
+
 
 
 
