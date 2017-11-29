@@ -11,6 +11,8 @@ Vista trasera del dispositivo:
 
 # Modelado Pulsera
 
+El propósito de la pulsera es permitir la medición de distancia entre el usuario y los obstáculos o abismos presentes en el suelo o a la altura de la cintura del usuario. La pulsera cuenta con un sensor de ultrasonido. 
+
 ![Pulsera](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/Captura%20de%20pantalla%20de%202017-11-29%2009-25-28.png)
 
 # Diagrama de estados de los periféricos
