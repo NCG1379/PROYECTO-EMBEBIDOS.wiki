@@ -25,4 +25,4 @@ En el caso del proyecto E-Sense las especificaciones y limitaciones del proyecto
 Las especificaciones para la familia F1 son:
 STM32F1 	ARM Cortex-M3 	2.0 to 3.6 	24 to 72 	16k to 1M 	4 to 96 	USB 2.0 FS/OTG, CAN 2.0B, FSCM, 3-phase timer, SDIO, Ethernet, HDMI CEC, I2S.
 
-![](https://static5.arrow.com/pdfs/2014/4/17/8/46/47/886/st_/manual/stm32vldiscovery_fig.1_4.jpg)
+![Representación del diagrama interno de la STM32F1 ](http://www.eeworld.com.cn/uploadfile/qcdz/uploadfile/201212/20121210085825854.jpg)
