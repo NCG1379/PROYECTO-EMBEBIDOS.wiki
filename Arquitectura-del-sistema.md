@@ -23,6 +23,12 @@ Estos procesadores se diseñan con especial énfasis en la reslución de problem
 En el caso del proyecto E-Sense las especificaciones y limitaciones del proyecto requerían que se utilizara un procesamiento en tiempo real para resolver tareas hardware-software de bajo consumo. Teniendo esto presenta la arquitectura que se asemejaba de forma más próxima a los requerimientos del proyecto era la basada en la arquitectura STM32. Los STM32 son una familia de microprocesadores diseñados para aplicaciones embebidas, se basan en microcontroladores de 32 bits. La arquitectura de STM32 se divide a su vez en otras arquitecturas de subfamilias de la arquitectura M, con distintos diseños y aplicabilidades. El microprocesador utilizado es uno basado en la categoría STM32F100, esta hace parte de la serie F de ST que fue la primera familia de MCU a incorporarse en el mercado.La ventaja de estos dispositivos en aplicaciones hardware radica en que estos integrados ya tienen incorporados varios periéricos de comunicación, necesarios para comunicarse con otros dispositivos. Entre estos podemos encontrar protocolos como i2c, SPI, UART, ADC, que permiten la interacción entre perifericos para la programación de tareas específicas.  
 
 Las especificaciones para la familia F1 son:
-STM32F1 	ARM Cortex-M3 	2.0 to 3.6 	24 to 72 	16k to 1M 	4 to 96 	USB 2.0 FS/OTG, CAN 2.0B, FSCM, 3-phase timer, SDIO, Ethernet, HDMI CEC, I2S.
+STM32F1 	ARM Cortex-M3 	2.0 to 3.6 	24 to 72 	16k to 1M 	4 to 96 	USB 2.0 FS/OTG, CAN 2.0B, FSCM, 3-phase timer, SDIO, Ethernet, HDMI CEC, I2S. En la imagen siguiente se muestra la representación del diagrama interno de la STM32F1:
 
 ![Representación del diagrama interno de la STM32F1 ](http://www.eeworld.com.cn/uploadfile/qcdz/uploadfile/201212/20121210085825854.jpg)
+
+## Software
+
+Para la parte de control de sistema operativo se integró al dispositivo el Onion Omega 2+, encargado de las operaciones y ejecuciones de taeas destinadas a los dispositivios hardware.
+
+![](https://www.board-db.org/news/wp-content/uploads/2016/09/omega2-1024x536.jpg) 
