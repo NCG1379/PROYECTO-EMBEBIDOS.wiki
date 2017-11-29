@@ -29,4 +29,4 @@ El dispositivo SenGlasses es un proyecto que reúne las características de unas
 
 ## Diagrama de Flujo - Detección de Objetos
 
-![Fluxe](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/Diagrama.jpg)
+![Fluxe](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/Captura%20de%20pantalla%20de%202017-11-29%2009-47-26.png)
