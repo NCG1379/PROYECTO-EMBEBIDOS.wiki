@@ -9,6 +9,10 @@ Vista trasera del dispositivo:
 
 ![GafasB](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/%C3%ADndice2.jpeg)
 
+# Modelado Pulsera
+
+![Pulsera](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/Captura%20de%20pantalla%20de%202017-11-29%2009-25-28.png)
+
 # Diagrama de estados de los periféricos
 
 En el caso de los periféricos utilizados se hicieron esquemas de funcionamiento para hacer más versatil su incorporación al esquema de trabajo del prototipo. En la imagen siguiente se muestra un diagrama de estados que ejemplifica el funcionamiento del modulo LCD. En este se emplea un estado de no inicialización en donde no se llaman ninguno de los componentes necesarios para ejecutar el modulo. Una función de encendido inicia el modulo, no obstante solo funciona como un esquema de inicio debido a que no se le generan instrucciones a la pantalla. En el siguiente item, ya que la LCD se encuentra en un estado funcional de encendido, es posible que reciba los comandos de escritura generados por el usuario.
