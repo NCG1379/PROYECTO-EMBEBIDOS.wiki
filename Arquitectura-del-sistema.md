@@ -15,8 +15,12 @@ Cada una de estas arquitecturas presenta sus propias ventajas dependiendo del pr
 Son arquitecturas diseñadas para ser utilizadas en aplicaciones que requieren poco espacio y bajo consumo de potencia. Se diseñan especialmente para ser diseñados como procesadores deterministicos y de procesamiento de tiempo real. M hace referencia a micontrolador.
 
 ### Cortex-A: 
-Es una arquitectura diseñada para alto rendimiento. Este tipo de procesadores estan diseñados para ejecutar apliaciones, de aquí la denominaciónA.
+Es una arquitectura diseñada para alto rendimiento. Este tipo de procesadores estan diseñados para ejecutar apliaciones, de aquí la denominación A.
 
 ### Cortex-R: 
 Estos procesadores se diseñan con especial énfasis en la reslución de problemas de tiempo real. Este tipo de procesadores ofrece gran rendimiento donde se hace necesario que se de cofiabilidad, tolerancia a fallos y respuestas determinísticas a probemas reales. 
 
+En el caso del proyecto E-Sense las especificaciones y limitaciones del proyecto requerían que se utilizara un procesamiento en tiempo real para resolver tareas hardware-software de bajo consumo. Teniendo esto presenta la arquitectura que se asemejaba de forma más próxima a los requerimientos del proyecto era la basada en la arquitectura STM32. Los STM32 son una familia de microprocesadores diseñados para aplicaciones embebidas, se basan en microcontroladores de 32 bits. La arquitectura de STM32 se divide a su vez en otras arquitecturas de subfamilias de la arquitectura M, con distintos diseños y aplicabilidades. El microprocesador utilizado es uno basado en la categoría STM32F100, esta hace parte de la serie F de ST que fue la primera familia de MCU a incorporarse en el mercado.La ventaja de estos dispositivos en aplicaciones hardware radica en que estos integrados ya tienen incorporados varios periéricos de comunicación, necesarios para comunicarse con otros dispositivos. Entre estos podemos encontrar protocolos como i2c, SPI, UART, ADC, que permiten la interacción entre perifericos para la programación de tareas específicas.  
+
+Las especificaciones para la familia F1 son:
+STM32F1 	ARM Cortex-M3 	2.0 to 3.6 	24 to 72 	16k to 1M 	4 to 96 	USB 2.0 FS/OTG, CAN 2.0B, FSCM, 3-phase timer, SDIO, Ethernet, HDMI CEC, I2S.
