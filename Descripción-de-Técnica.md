@@ -7,12 +7,6 @@ Las SenGlasses es un dispositivo que permite censar la distancia que hay del usu
 
 ![funcionamiento_sonar](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/SRF02.png)
 
-## Gisroscopio
-
-A partir del giroscopio se plantea que el sensor detecte la inclinación del sensor respecto al suelo, esto para dar la opción al usuario de poder configurar la lectura del mismo, es decir si desea leer la distancia que recibe el sensor sin tener en cuenta la inclinación de este, o el usario puede activar una opción que permite leer la distancia que representa el objeto que esta frente a el.
-
-![Giroscopio](https://user-images.githubusercontent.com/17690499/29133781-2b8a5a1c-7cfa-11e7-84aa-f8101a9fb493.jpg)
-
 
 ## Sistema de Comunicación mediante vibraciones
 
