@@ -29,5 +29,7 @@ En estos rangos las sensibilidades altas van a presentar una vibración mayor in
 
 Cuando el sistema no detecta nada en el sensor de las gafas y la pulsera envía unos pulsos para indicar al usuario que el sistema sigue funcionando. 
 
-### Pantalla de visulaización
+### Pantalla de Visualización
+
+La pantalla es usada para permitir al personal que asista al usuario la oportunidad de ver la distancia medida. De la misma manera se puede usar para la configuración y calibración del sistema.
 
