@@ -60,7 +60,7 @@ La idea detrás de la utilización de la omega radica en la capacidad de procesa
 
 # Esquema de funcionamiento general del dispositivo
 
-
+![](https://github.com/NCG1379/PROYECTO-EMBEBIDOS/blob/master/ss.png?raw=true)
 
 
 
